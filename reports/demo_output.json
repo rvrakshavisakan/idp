@@ -1,0 +1,630 @@
+{
+  "node_a": "00000000-0000-4000-8000-000000000001",
+  "destination_f": "00000000-0000-4000-8000-000000000006",
+  "directory_before_forwarding": [
+    {
+      "device_id": "00000000-0000-4000-8000-000000000002",
+      "identity_reference": null,
+      "status": "DIRECTLY_REACHABLE",
+      "hop_count": 1,
+      "next_hop_device_id": "00000000-0000-4000-8000-000000000002",
+      "advertised_by_device_id": null,
+      "last_updated_at": 1800000006.0,
+      "last_confirmed_at": 1800000006.0,
+      "routing_information_freshness": 1.0,
+      "destination_predictability": 0.75,
+      "prediction_confidence": 0.5599962797619048,
+      "route_confidence": 1.0,
+      "alternative_next_hops": [
+        "00000000-0000-4000-8000-000000000002"
+      ],
+      "route_paths": [
+        [
+          "00000000-0000-4000-8000-000000000001",
+          "00000000-0000-4000-8000-000000000002"
+        ]
+      ],
+      "protocol_version": 1
+    },
+    {
+      "device_id": "00000000-0000-4000-8000-000000000003",
+      "identity_reference": null,
+      "status": "KNOWN_INDIRECT",
+      "hop_count": 2,
+      "next_hop_device_id": "00000000-0000-4000-8000-000000000002",
+      "advertised_by_device_id": "00000000-0000-4000-8000-000000000002",
+      "last_updated_at": 1800000006.0,
+      "last_confirmed_at": 1800000006.0,
+      "routing_information_freshness": 1.0,
+      "destination_predictability": 0.8042672929528761,
+      "prediction_confidence": 0.559999255952381,
+      "route_confidence": 1.0,
+      "alternative_next_hops": [
+        "00000000-0000-4000-8000-000000000002"
+      ],
+      "route_paths": [
+        [
+          "00000000-0000-4000-8000-000000000001",
+          "00000000-0000-4000-8000-000000000002",
+          "00000000-0000-4000-8000-000000000003"
+        ]
+      ],
+      "protocol_version": 1
+    },
+    {
+      "device_id": "00000000-0000-4000-8000-000000000004",
+      "identity_reference": null,
+      "status": "KNOWN_INDIRECT",
+      "hop_count": 3,
+      "next_hop_device_id": "00000000-0000-4000-8000-000000000002",
+      "advertised_by_device_id": "00000000-0000-4000-8000-000000000002",
+      "last_updated_at": 1800000005.0,
+      "last_confirmed_at": 1800000005.0,
+      "routing_information_freshness": 0.9966666666666667,
+      "destination_predictability": 0.5701244132609343,
+      "prediction_confidence": 0.44999925595238094,
+      "route_confidence": 1.0,
+      "alternative_next_hops": [
+        "00000000-0000-4000-8000-000000000002"
+      ],
+      "route_paths": [
+        [
+          "00000000-0000-4000-8000-000000000001",
+          "00000000-0000-4000-8000-000000000002",
+          "00000000-0000-4000-8000-000000000003",
+          "00000000-0000-4000-8000-000000000004"
+        ]
+      ],
+      "protocol_version": 1
+    },
+    {
+      "device_id": "00000000-0000-4000-8000-000000000005",
+      "identity_reference": null,
+      "status": "KNOWN_INDIRECT",
+      "hop_count": 4,
+      "next_hop_device_id": "00000000-0000-4000-8000-000000000002",
+      "advertised_by_device_id": "00000000-0000-4000-8000-000000000002",
+      "last_updated_at": 1800000004.0,
+      "last_confirmed_at": 1800000004.0,
+      "routing_information_freshness": 0.9933333333333333,
+      "destination_predictability": 0.2289033825109127,
+      "prediction_confidence": 0.44999925595238094,
+      "route_confidence": 1.0,
+      "alternative_next_hops": [
+        "00000000-0000-4000-8000-000000000002"
+      ],
+      "route_paths": [
+        [
+          "00000000-0000-4000-8000-000000000001",
+          "00000000-0000-4000-8000-000000000002",
+          "00000000-0000-4000-8000-000000000003",
+          "00000000-0000-4000-8000-000000000004",
+          "00000000-0000-4000-8000-000000000005"
+        ]
+      ],
+      "protocol_version": 1
+    },
+    {
+      "device_id": "00000000-0000-4000-8000-000000000006",
+      "identity_reference": null,
+      "status": "KNOWN_INDIRECT",
+      "hop_count": 5,
+      "next_hop_device_id": "00000000-0000-4000-8000-000000000002",
+      "advertised_by_device_id": "00000000-0000-4000-8000-000000000002",
+      "last_updated_at": 1800000003.0,
+      "last_confirmed_at": 1800000003.0,
+      "routing_information_freshness": 0.99,
+      "destination_predictability": 0.04850621606774644,
+      "prediction_confidence": 0.44999925595238094,
+      "route_confidence": 1.0,
+      "alternative_next_hops": [
+        "00000000-0000-4000-8000-000000000002"
+      ],
+      "route_paths": [
+        [
+          "00000000-0000-4000-8000-000000000001",
+          "00000000-0000-4000-8000-000000000002",
+          "00000000-0000-4000-8000-000000000003",
+          "00000000-0000-4000-8000-000000000004",
+          "00000000-0000-4000-8000-000000000005",
+          "00000000-0000-4000-8000-000000000006"
+        ]
+      ],
+      "protocol_version": 1
+    }
+  ],
+  "first_message_id": "be5be6e2-4489-44e4-bac9-824fb8d79300",
+  "first_message_delivered": true,
+  "first_forwarding_events": [
+    {
+      "time": 1800000006.0,
+      "type": "message_created",
+      "node": "00000000-0000-4000-8000-000000000001",
+      "message_id": "be5be6e2-4489-44e4-bac9-824fb8d79300",
+      "destination": "00000000-0000-4000-8000-000000000006"
+    },
+    {
+      "type": "forwarded",
+      "message_id": "be5be6e2-4489-44e4-bac9-824fb8d79300",
+      "next_hop": "00000000-0000-4000-8000-000000000002",
+      "decision": {
+        "destination_device_id": "00000000-0000-4000-8000-000000000006",
+        "selected_device_ids": [
+          "00000000-0000-4000-8000-000000000002"
+        ],
+        "candidate_rankings": [
+          {
+            "device_id": "00000000-0000-4000-8000-000000000002",
+            "utility": 0.39263434609837966,
+            "features": {
+              "destination_progress_raw": 0.12641657851705307,
+              "destination_progress": 0.056887366272719626,
+              "prediction_confidence": 0.44999925595238094,
+              "link_quality": 0.3514917860195183,
+              "forwarding_reliability": 0.5,
+              "connection_stability": 0.2,
+              "energy_availability": 1.0,
+              "buffer_capacity": 1.0,
+              "routing_information_freshness": 1.0,
+              "advertises_destination": 1.0
+            },
+            "explanation": "utility=0.393; strongest factor=energy availability; threshold=0.050"
+          }
+        ],
+        "rejected_candidates": {},
+        "selection_reason": "Selected 00000000-0000-4000-8000-000000000002 with utility 0.393; hard eligibility checks passed."
+      },
+      "reason": "forwarding acknowledgement; single copy moved",
+      "time": 1800000007.0,
+      "node": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "type": "forwarded",
+      "message_id": "be5be6e2-4489-44e4-bac9-824fb8d79300",
+      "next_hop": "00000000-0000-4000-8000-000000000003",
+      "decision": {
+        "destination_device_id": "00000000-0000-4000-8000-000000000006",
+        "selected_device_ids": [
+          "00000000-0000-4000-8000-000000000003"
+        ],
+        "candidate_rankings": [
+          {
+            "device_id": "00000000-0000-4000-8000-000000000003",
+            "utility": 0.42385889159794854,
+            "features": {
+              "destination_progress_raw": 0.33563701059468154,
+              "destination_progress": 0.1510364050376881,
+              "prediction_confidence": 0.44999925595238094,
+              "link_quality": 0.3399743322317178,
+              "forwarding_reliability": 0.5,
+              "connection_stability": 0.2,
+              "energy_availability": 1.0,
+              "buffer_capacity": 1.0,
+              "routing_information_freshness": 1.0,
+              "advertises_destination": 1.0
+            },
+            "explanation": "utility=0.424; strongest factor=energy availability; threshold=0.050"
+          }
+        ],
+        "rejected_candidates": {
+          "00000000-0000-4000-8000-000000000001": [
+            "candidate already appears in message path",
+            "candidate already possesses this message"
+          ]
+        },
+        "selection_reason": "Selected 00000000-0000-4000-8000-000000000003 with utility 0.424; hard eligibility checks passed."
+      },
+      "reason": "forwarding acknowledgement; single copy moved",
+      "time": 1800000007.0,
+      "node": "00000000-0000-4000-8000-000000000002"
+    },
+    {
+      "type": "forwarded",
+      "message_id": "be5be6e2-4489-44e4-bac9-824fb8d79300",
+      "next_hop": "00000000-0000-4000-8000-000000000004",
+      "decision": {
+        "destination_device_id": "00000000-0000-4000-8000-000000000006",
+        "selected_device_ids": [
+          "00000000-0000-4000-8000-000000000004"
+        ],
+        "candidate_rankings": [
+          {
+            "device_id": "00000000-0000-4000-8000-000000000004",
+            "utility": 0.44634315738480357,
+            "features": {
+              "destination_progress_raw": 0.4527102871539055,
+              "destination_progress": 0.2037192923812462,
+              "prediction_confidence": 0.44999925595238094,
+              "link_quality": 0.36694270034244975,
+              "forwarding_reliability": 0.5,
+              "connection_stability": 0.2,
+              "energy_availability": 1.0,
+              "buffer_capacity": 1.0,
+              "routing_information_freshness": 1.0,
+              "advertises_destination": 1.0
+            },
+            "explanation": "utility=0.446; strongest factor=energy availability; threshold=0.050"
+          }
+        ],
+        "rejected_candidates": {
+          "00000000-0000-4000-8000-000000000002": [
+            "candidate already appears in message path",
+            "candidate already possesses this message"
+          ]
+        },
+        "selection_reason": "Selected 00000000-0000-4000-8000-000000000004 with utility 0.446; hard eligibility checks passed."
+      },
+      "reason": "forwarding acknowledgement; single copy moved",
+      "time": 1800000007.0,
+      "node": "00000000-0000-4000-8000-000000000003"
+    },
+    {
+      "type": "forwarded",
+      "message_id": "be5be6e2-4489-44e4-bac9-824fb8d79300",
+      "next_hop": "00000000-0000-4000-8000-000000000005",
+      "decision": {
+        "destination_device_id": "00000000-0000-4000-8000-000000000006",
+        "selected_device_ids": [
+          "00000000-0000-4000-8000-000000000005"
+        ],
+        "candidate_rankings": [
+          {
+            "device_id": "00000000-0000-4000-8000-000000000005",
+            "utility": 0.40536382578618047,
+            "features": {
+              "destination_progress_raw": 0.17876807598782363,
+              "destination_progress": 0.10010998954121994,
+              "prediction_confidence": 0.559999255952381,
+              "link_quality": 0.3355021963116897,
+              "forwarding_reliability": 0.5,
+              "connection_stability": 0.2,
+              "energy_availability": 1.0,
+              "buffer_capacity": 1.0,
+              "routing_information_freshness": 1.0,
+              "advertises_destination": 1.0
+            },
+            "explanation": "utility=0.405; strongest factor=energy availability; threshold=0.050"
+          }
+        ],
+        "rejected_candidates": {
+          "00000000-0000-4000-8000-000000000003": [
+            "candidate already appears in message path",
+            "candidate already possesses this message"
+          ]
+        },
+        "selection_reason": "Selected 00000000-0000-4000-8000-000000000005 with utility 0.405; hard eligibility checks passed."
+      },
+      "reason": "forwarding acknowledgement; single copy moved",
+      "time": 1800000007.0,
+      "node": "00000000-0000-4000-8000-000000000004"
+    },
+    {
+      "type": "delivery",
+      "message_id": "be5be6e2-4489-44e4-bac9-824fb8d79300",
+      "next_hop": "00000000-0000-4000-8000-000000000006",
+      "reason": "authenticated delivery acknowledgement",
+      "time": 1800000007.0,
+      "node": "00000000-0000-4000-8000-000000000005"
+    }
+  ],
+  "no_relay_message_id": "d9fdb48d-b508-4f1f-b44c-b78a35056b1b",
+  "no_relay_status": "WAITING_FOR_RELAY",
+  "no_relay_events": [
+    {
+      "type": "waiting",
+      "message_id": "d9fdb48d-b508-4f1f-b44c-b78a35056b1b",
+      "decision": {
+        "destination_device_id": "00000000-0000-4000-8000-000000000006",
+        "selected_device_ids": [],
+        "candidate_rankings": [],
+        "rejected_candidates": {},
+        "selection_reason": "No eligible candidate met the minimum utility threshold."
+      },
+      "reason": "No eligible candidate met the minimum utility threshold.",
+      "time": 1800000008.0,
+      "node": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "stale_or_uncertain_entries": [
+    {
+      "device_id": "00000000-0000-4000-8000-000000000002",
+      "identity_reference": null,
+      "status": "STALE_OR_UNCERTAIN",
+      "hop_count": null,
+      "next_hop_device_id": null,
+      "advertised_by_device_id": null,
+      "last_updated_at": 1800000007.0,
+      "last_confirmed_at": 1800000007.0,
+      "routing_information_freshness": 0.9633333333333334,
+      "destination_predictability": 0.75,
+      "prediction_confidence": 0.5599955357142857,
+      "route_confidence": 0.0,
+      "alternative_next_hops": [],
+      "route_paths": [],
+      "protocol_version": 1
+    },
+    {
+      "device_id": "00000000-0000-4000-8000-000000000003",
+      "identity_reference": null,
+      "status": "STALE_OR_UNCERTAIN",
+      "hop_count": 2,
+      "next_hop_device_id": "00000000-0000-4000-8000-000000000002",
+      "advertised_by_device_id": "00000000-0000-4000-8000-000000000002",
+      "last_updated_at": 1800000007.0,
+      "last_confirmed_at": 1800000007.0,
+      "routing_information_freshness": 0.9633333333333334,
+      "destination_predictability": 0.8254925302322476,
+      "prediction_confidence": 0.559999255952381,
+      "route_confidence": 1.0,
+      "alternative_next_hops": [
+        "00000000-0000-4000-8000-000000000002"
+      ],
+      "route_paths": [
+        [
+          "00000000-0000-4000-8000-000000000001",
+          "00000000-0000-4000-8000-000000000002",
+          "00000000-0000-4000-8000-000000000003"
+        ]
+      ],
+      "protocol_version": 1
+    },
+    {
+      "device_id": "00000000-0000-4000-8000-000000000004",
+      "identity_reference": null,
+      "status": "STALE_OR_UNCERTAIN",
+      "hop_count": 3,
+      "next_hop_device_id": "00000000-0000-4000-8000-000000000002",
+      "advertised_by_device_id": "00000000-0000-4000-8000-000000000002",
+      "last_updated_at": 1800000006.0,
+      "last_confirmed_at": 1800000006.0,
+      "routing_information_freshness": 0.96,
+      "destination_predictability": 0.6572639605443625,
+      "prediction_confidence": 0.44999925595238094,
+      "route_confidence": 1.0,
+      "alternative_next_hops": [
+        "00000000-0000-4000-8000-000000000002"
+      ],
+      "route_paths": [
+        [
+          "00000000-0000-4000-8000-000000000001",
+          "00000000-0000-4000-8000-000000000002",
+          "00000000-0000-4000-8000-000000000003",
+          "00000000-0000-4000-8000-000000000004"
+        ]
+      ],
+      "protocol_version": 1
+    },
+    {
+      "device_id": "00000000-0000-4000-8000-000000000005",
+      "identity_reference": null,
+      "status": "STALE_OR_UNCERTAIN",
+      "hop_count": 4,
+      "next_hop_device_id": "00000000-0000-4000-8000-000000000002",
+      "advertised_by_device_id": "00000000-0000-4000-8000-000000000002",
+      "last_updated_at": 1800000005.0,
+      "last_confirmed_at": 1800000005.0,
+      "routing_information_freshness": 0.9566666666666667,
+      "destination_predictability": 0.32609263901776026,
+      "prediction_confidence": 0.44999925595238094,
+      "route_confidence": 1.0,
+      "alternative_next_hops": [
+        "00000000-0000-4000-8000-000000000002"
+      ],
+      "route_paths": [
+        [
+          "00000000-0000-4000-8000-000000000001",
+          "00000000-0000-4000-8000-000000000002",
+          "00000000-0000-4000-8000-000000000003",
+          "00000000-0000-4000-8000-000000000004",
+          "00000000-0000-4000-8000-000000000005"
+        ]
+      ],
+      "protocol_version": 1
+    },
+    {
+      "device_id": "00000000-0000-4000-8000-000000000006",
+      "identity_reference": null,
+      "status": "STALE_OR_UNCERTAIN",
+      "hop_count": 5,
+      "next_hop_device_id": "00000000-0000-4000-8000-000000000002",
+      "advertised_by_device_id": "00000000-0000-4000-8000-000000000002",
+      "last_updated_at": 1800000004.0,
+      "last_confirmed_at": 1800000004.0,
+      "routing_information_freshness": 0.9533333333333334,
+      "destination_predictability": 0.09440281843894882,
+      "prediction_confidence": 0.44999925595238094,
+      "route_confidence": 1.0,
+      "alternative_next_hops": [
+        "00000000-0000-4000-8000-000000000002"
+      ],
+      "route_paths": [
+        [
+          "00000000-0000-4000-8000-000000000001",
+          "00000000-0000-4000-8000-000000000002",
+          "00000000-0000-4000-8000-000000000003",
+          "00000000-0000-4000-8000-000000000004",
+          "00000000-0000-4000-8000-000000000005",
+          "00000000-0000-4000-8000-000000000006"
+        ]
+      ],
+      "protocol_version": 1
+    }
+  ],
+  "resumed_events": [
+    {
+      "type": "forwarded",
+      "message_id": "d9fdb48d-b508-4f1f-b44c-b78a35056b1b",
+      "next_hop": "00000000-0000-4000-8000-000000000002",
+      "decision": {
+        "destination_device_id": "00000000-0000-4000-8000-000000000006",
+        "selected_device_ids": [
+          "00000000-0000-4000-8000-000000000002"
+        ],
+        "candidate_rankings": [
+          {
+            "device_id": "00000000-0000-4000-8000-000000000002",
+            "utility": 0.4889780922569492,
+            "features": {
+              "destination_progress_raw": 0.4392224402794783,
+              "destination_progress": 0.19764977132335432,
+              "prediction_confidence": 0.44999925595238094,
+              "link_quality": 0.3606978152918349,
+              "forwarding_reliability": 0.625,
+              "connection_stability": 0.40700000000000003,
+              "energy_availability": 0.99996,
+              "buffer_capacity": 1.0,
+              "routing_information_freshness": 1.0,
+              "advertises_destination": 1.0
+            },
+            "explanation": "utility=0.489; strongest factor=buffer capacity; threshold=0.050"
+          }
+        ],
+        "rejected_candidates": {},
+        "selection_reason": "Selected 00000000-0000-4000-8000-000000000002 with utility 0.489; hard eligibility checks passed."
+      },
+      "reason": "forwarding acknowledgement; single copy moved",
+      "time": 1800000019.0,
+      "node": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "type": "forwarded",
+      "message_id": "d9fdb48d-b508-4f1f-b44c-b78a35056b1b",
+      "next_hop": "00000000-0000-4000-8000-000000000003",
+      "decision": {
+        "destination_device_id": "00000000-0000-4000-8000-000000000006",
+        "selected_device_ids": [
+          "00000000-0000-4000-8000-000000000003"
+        ],
+        "candidate_rankings": [
+          {
+            "device_id": "00000000-0000-4000-8000-000000000003",
+            "utility": 0.4553691394567515,
+            "features": {
+              "destination_progress_raw": 0.4414357732826969,
+              "destination_progress": 0.19864576952797752,
+              "prediction_confidence": 0.44999925595238094,
+              "link_quality": 0.27231413414639555,
+              "forwarding_reliability": 0.625,
+              "connection_stability": 0.2,
+              "energy_availability": 0.99996,
+              "buffer_capacity": 1.0,
+              "routing_information_freshness": 1.0,
+              "advertises_destination": 1.0
+            },
+            "explanation": "utility=0.455; strongest factor=buffer capacity; threshold=0.050"
+          }
+        ],
+        "rejected_candidates": {
+          "00000000-0000-4000-8000-000000000001": [
+            "candidate already appears in message path",
+            "candidate already possesses this message"
+          ]
+        },
+        "selection_reason": "Selected 00000000-0000-4000-8000-000000000003 with utility 0.455; hard eligibility checks passed."
+      },
+      "reason": "forwarding acknowledgement; single copy moved",
+      "time": 1800000019.0,
+      "node": "00000000-0000-4000-8000-000000000002"
+    },
+    {
+      "type": "forwarded",
+      "message_id": "d9fdb48d-b508-4f1f-b44c-b78a35056b1b",
+      "next_hop": "00000000-0000-4000-8000-000000000004",
+      "decision": {
+        "destination_device_id": "00000000-0000-4000-8000-000000000006",
+        "selected_device_ids": [
+          "00000000-0000-4000-8000-000000000004"
+        ],
+        "candidate_rankings": [
+          {
+            "device_id": "00000000-0000-4000-8000-000000000004",
+            "utility": 0.4293503504435775,
+            "features": {
+              "destination_progress_raw": 0.25930033780942163,
+              "destination_progress": 0.11668495908244077,
+              "prediction_confidence": 0.44999925595238094,
+              "link_quality": 0.29009743176482156,
+              "forwarding_reliability": 0.625,
+              "connection_stability": 0.2,
+              "energy_availability": 0.99996,
+              "buffer_capacity": 1.0,
+              "routing_information_freshness": 1.0,
+              "advertises_destination": 1.0
+            },
+            "explanation": "utility=0.429; strongest factor=buffer capacity; threshold=0.050"
+          }
+        ],
+        "rejected_candidates": {
+          "00000000-0000-4000-8000-000000000002": [
+            "candidate already appears in message path",
+            "candidate already possesses this message"
+          ]
+        },
+        "selection_reason": "Selected 00000000-0000-4000-8000-000000000004 with utility 0.429; hard eligibility checks passed."
+      },
+      "reason": "forwarding acknowledgement; single copy moved",
+      "time": 1800000019.0,
+      "node": "00000000-0000-4000-8000-000000000003"
+    },
+    {
+      "type": "forwarded",
+      "message_id": "d9fdb48d-b508-4f1f-b44c-b78a35056b1b",
+      "next_hop": "00000000-0000-4000-8000-000000000005",
+      "decision": {
+        "destination_device_id": "00000000-0000-4000-8000-000000000006",
+        "selected_device_ids": [
+          "00000000-0000-4000-8000-000000000005"
+        ],
+        "candidate_rankings": [
+          {
+            "device_id": "00000000-0000-4000-8000-000000000005",
+            "utility": 0.3863203034025282,
+            "features": {
+              "destination_progress_raw": 0.0,
+              "destination_progress": 0.0,
+              "prediction_confidence": 0.559999255952381,
+              "link_quality": 0.275495356016855,
+              "forwarding_reliability": 0.625,
+              "connection_stability": 0.2,
+              "energy_availability": 0.99996,
+              "buffer_capacity": 1.0,
+              "routing_information_freshness": 1.0,
+              "advertises_destination": 1.0
+            },
+            "explanation": "utility=0.386; strongest factor=buffer capacity; threshold=0.050"
+          }
+        ],
+        "rejected_candidates": {
+          "00000000-0000-4000-8000-000000000003": [
+            "candidate already appears in message path",
+            "candidate already possesses this message"
+          ]
+        },
+        "selection_reason": "Selected 00000000-0000-4000-8000-000000000005 with utility 0.386; hard eligibility checks passed."
+      },
+      "reason": "forwarding acknowledgement; single copy moved",
+      "time": 1800000019.0,
+      "node": "00000000-0000-4000-8000-000000000004"
+    },
+    {
+      "type": "delivery",
+      "message_id": "d9fdb48d-b508-4f1f-b44c-b78a35056b1b",
+      "next_hop": "00000000-0000-4000-8000-000000000006",
+      "reason": "authenticated delivery acknowledgement",
+      "time": 1800000019.0,
+      "node": "00000000-0000-4000-8000-000000000005"
+    }
+  ],
+  "waiting_message_delivered": true,
+  "metrics": {
+    "created": 2,
+    "delivered": 2,
+    "delivery_ratio": 1.0,
+    "transmissions": 10,
+    "average_delivery_delay_s": 6.5,
+    "p95_delivery_delay_s": 12.0,
+    "forwarding_overhead": 5.0,
+    "energy_consumption_estimate_mj": 3.999999999996362,
+    "stale_directory_entry_ratio": 0.1
+  }
+}
